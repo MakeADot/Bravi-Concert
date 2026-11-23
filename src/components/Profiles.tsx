@@ -1,10 +1,11 @@
 import { useEffect, useId, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { X } from 'lucide-react';
-import { profiles, type Profile } from '../data/profiles';
+import { findProfiles, type Profile } from '../data/profiles';
 import { asset } from '../site';
 
-export default function Profiles() {
+export default function Profiles({ sessionId }: { sessionId: string }) {
+  const profiles = findProfiles(sessionId);
   const [selected, setSelected] = useState<Profile | null>(null);
 
   return (
@@ -23,14 +24,16 @@ export default function Profiles() {
             transition={{ delay: index * 0.1 }}
             className="glass-panel p-4 sm:p-5 flex gap-4 sm:gap-5"
           >
-            <div className="w-28 sm:w-36 shrink-0 aspect-[3/4] rounded-xl overflow-hidden border border-white/20 bg-[#10243f]">
-              <img
-                src={asset(profile.photo)}
-                alt=""
-                className="h-full w-full object-cover"
-                style={{ objectPosition: profile.photoPosition }}
-              />
-            </div>
+            {profile.photo && (
+              <div className="w-28 sm:w-36 shrink-0 aspect-[3/4] rounded-xl overflow-hidden border border-white/20 bg-[#10243f]">
+                <img
+                  src={asset(profile.photo)}
+                  alt=""
+                  className="h-full w-full object-cover"
+                  style={{ objectPosition: profile.photoPosition }}
+                />
+              </div>
+            )}
 
             <div className="min-w-0 flex-1 flex flex-col">
               <span className="text-bravi-deep text-xs font-bold tracking-widest uppercase block mb-1">
@@ -109,14 +112,16 @@ function ProfileModal({ profile, onClose }: { profile: Profile | null; onClose: 
             className="glass-panel relative z-10 w-full sm:max-w-lg max-h-[88vh] flex flex-col rounded-t-2xl sm:rounded-2xl outline-none bg-[#061428]/95"
           >
             <div className="flex items-start gap-4 p-5 sm:p-6 pb-4 border-b border-bravi-line shrink-0">
-              <div className="w-16 h-20 sm:w-20 sm:h-24 rounded-xl overflow-hidden bg-[#10243f] shrink-0">
-                <img
-                  src={asset(profile.photo)}
-                  alt=""
-                  className="h-full w-full object-cover"
-                  style={{ objectPosition: profile.photoPosition }}
-                />
-              </div>
+              {profile.photo && (
+                <div className="w-16 h-20 sm:w-20 sm:h-24 rounded-xl overflow-hidden bg-[#10243f] shrink-0">
+                  <img
+                    src={asset(profile.photo)}
+                    alt=""
+                    className="h-full w-full object-cover"
+                    style={{ objectPosition: profile.photoPosition }}
+                  />
+                </div>
+              )}
               <div className="min-w-0 flex-1 pt-0.5">
                 <span className="text-bravi-deep text-xs font-bold tracking-widest uppercase block mb-1">
                   {profile.instrument}

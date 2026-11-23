@@ -45,8 +45,8 @@ export default function FkiLobbyConcert() {
             </dl>
           </div>
         </section>
-        <Program />
-        <Profiles />
+        <Program sessionId={session.id} />
+        <Profiles sessionId={session.id} />
       </main>
       <Footer />
     </div>

@@ -1,30 +1,17 @@
 import { EyeOff } from 'lucide-react';
+import { findPrograms } from '../data/programs';
+import { findSession } from '../data/sessions';
 
-type ProgramItem = {
-  id: number;
-  title: string;
-  source: string;
-  note?: string;
-};
+function programCaption(sessionId: string) {
+  const session = findSession(sessionId);
+  if (!session) return '곡 리스트';
+  const [, month, day] = session.date.split('-');
+  return `${Number(month)}월 ${Number(day)}일 곡 리스트`;
+}
 
-const programs: ProgramItem[] = [
-  { id: 1, title: '마중', source: '윤학준' },
-  { id: 2, title: 'Libertango', source: '피아졸라' },
-  { id: 3, title: 'A time for us', source: '영화 「로미오와 줄리엣」 OST' },
-  {
-    id: 4,
-    title: '사랑의 찬가',
-    source: '에디트 피아프',
-    note: '2024 파리 올림픽 개막식 삽입곡',
-  },
-  { id: 5, title: 'Czardas', source: '몬티' },
-  { id: 6, title: '항구의 겨울', source: '피아졸라', note: '부에노스아이레스의 사계 中' },
-  { id: 7, title: '시편 24', source: '소마트리오' },
-  { id: 8, title: 'Reality', source: '영화 「라붐」 OST' },
-  { id: 9, title: 'Finale', source: '엔니오 모리코네' },
-];
+export default function Program({ sessionId }: { sessionId: string }) {
+  const programs = findPrograms(sessionId);
 
-export default function Program() {
   return (
     <section id="program" className="py-16 px-6 max-w-screen-md mx-auto">
       <div className="text-center mb-10">
@@ -33,7 +20,7 @@ export default function Program() {
 
       <div className="glass-panel overflow-hidden">
         <table className="w-full text-left text-sm">
-          <caption className="sr-only">11월 18일 1회차 곡 리스트</caption>
+          <caption className="sr-only">{programCaption(sessionId)}</caption>
           <thead>
             <tr className="border-b border-bravi-line text-xs text-bravi-ink/45">
               <th scope="col" className="w-14 px-4 py-3 font-medium sm:px-5">
