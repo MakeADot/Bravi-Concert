@@ -48,11 +48,12 @@ export const sessions: Session[] = [
     path: '/12-02',
     date: '2026-12-02',
     dateLabel: '12/02 수',
-    title: '브라스 판타지아 in christmas',
-    ensemble: '금관악기 5중주',
-    lineup: '트롬본, 호른, 트럼펫1, 트럼펫2, 튜바',
-    feature: '금관악기의 화려한 울림으로 명곡을 듣고, 온몸으로 느끼는 크리스마스 사운드.',
-    available: false,
+    title: '브라스 판타지아 in Christmas',
+    ensemble: '금관 5중주',
+    lineup: '트럼펫1, 트럼펫2, 호른, 트롬본, 튜바',
+    feature:
+      '트럼펫, 호른, 트롬본, 튜바가 한데 모여, 로비를 환하게 밝히는 금관 5중주를 선보입니다.\n왕궁의 축전 음악에서 결혼 행진곡과 찬미가를 지나, 크리스마스 메들리로 무대를 잇습니다.\n12월의 첫 수요일, 찬란한 금관 소리와 함께 성탄을 앞둔 한낮을 맞이해 보세요.',
+    available: true,
   },
   {
     id: '12-09',

@@ -5,6 +5,7 @@ import { series, type Session } from '../data/sessions';
 const titleLines: Record<string, string[]> = {
   '11-18': ['3인 3색', '겨울 낭만 클래식'],
   '11-25': ['굿바이 2026', '클래식 세레나데'],
+  '12-02': ['브라스 판타지아', 'in Christmas'],
 };
 
 export default function Hero({ session }: { session: Session }) {
