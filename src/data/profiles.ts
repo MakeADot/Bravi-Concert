@@ -62,7 +62,7 @@ const profilesBySession: Record<string, Profile[]> = {
       photo: 'images/park-dongseok.jpg',
       photoPosition: 'center center',
       intro:
-        '연세대 전체 수석 졸업, 독일 에센 폴크방 국립음대 석사 최우등 졸업. 국제 콩쿠르 수상과 국내외 오케스트라 협연으로 폭넓은 음악적 역량을 인정받은 바이올리니스트.',
+        '연세대 전체 수석 졸업, 독일 에센 폴크방 국립음대 석사 최우등 졸업.\n국제 콩쿠르 수상과 국내외 오케스트라 협연으로 폭넓은 음악적 역량을 인정받은 바이올리니스트.',
       bio: [
         '작품에 대한 예리한 해석과 섬세한 보잉, 독창적인 음악성으로 주목받는 바이올리니스트 박동석은 서울예술고등학교를 거쳐 연세대학교 음악대학 관현악과를 4년 연속 실기 장학금을 받으며 전체 수석으로 졸업하였다. 이후 독일로 건너가 에센 폴크방 국립음대(Essen Folkwang Universität der Künste)에서 석사과정과 전문연주자과정(Ehemalige Konzertexamen)을 심사위원 만장일치 만점으로 최우등 졸업(Mit Auszeichnung)하였으며, 이어 동 대학원 실내악과정을 수료하며 연주자로서의 기반을 다졌다. 귀국 후에는 연세대학교 대학원에서 삼일문화재단 장학금을 수혜하며 박사과정을 수료하였다.',
         '일찍이 청소년 서울음악콩쿠르(세종문화회관상), 한국음악협회콩쿠르, 스트라드콩쿠르, 음연콩쿠르, 음악저널콩쿠르 등 국내 유수의 콩쿠르에서 입상하였으며, P. Vladigerov International Violin Competition에서 1위와 특별상(Prize for Best Performance of P. Vladigerov\'s Work)을 수상하며 국제적으로도 뛰어난 실력을 인정받았다. 특히 결선 무대는 불가리아 전역에 TV와 라디오로 생중계되어 큰 주목을 받았다.',
@@ -80,7 +80,7 @@ const profilesBySession: Record<string, Profile[]> = {
       photo: 'images/kwon-hyukmin.jpg',
       photoPosition: 'center center',
       intro:
-        '영국 왕립음악원 예비학교 졸업, 미국 서던 메소디스트 대학 석사 및 애리조나 주립대학교 박사과정 수료. 음악으로 진심 어린 교감을 전하는 바이올리니스트.',
+        '영국 왕립음악원 예비학교 졸업, 미국 서던 메소디스트 대학 석사 및 애리조나 주립대학교 박사과정 수료.\n음악으로 진심 어린 교감을 전하는 바이올리니스트.',
       bio: [
         '바이올리니스트 권혁민은 네 살에 바이올린을 시작해 어린 시절부터 음악과 함께 성장했다. 영국 왕립음악원(Royal College of Music) 예비학교를 졸업하고 로얄 홀로웨이 런던대학교(Royal Holloway University of London)에 재학하던 중 귀국하여 경원대학교(현 가천대학교) 음악대학에 편입, 전액 모범장학생으로 졸업하였다. 이후 미국 서던 메소디스트 대학(Southern Methodist University)에서 전액장학생으로 석사학위와 연주자과정을 수료하고, 애리조나 주립대학교(Arizona State University)에서 최고장학생으로 박사과정을 수료하며 전문 연주자로서의 기반을 다졌다.',
         '일찍이 오케스트라와 실내악 분야에서 두각을 나타낸 그는 Meadows Symphony Orchestra, Royal Holloway Symphony Orchestra, Royal Holloway Chamber Orchestra 등에서 악장을 역임했으며, University of London Symphony Orchestra(ULSO) Committee로도 활동했다. 영국 Royal Holloway Symphony Orchestra와 국군교향악단 등과 협연하며 솔리스트로서의 역량을 선보였고, Royal Albert Hall, Royal Festival Hall, 미국 Morton H. Meyerson Symphony Center 등 세계적인 공연장에서 연주하며 폭넓은 무대 경험을 쌓았다. 2016년 Hawaii Performing Arts Festival에 전액장학생으로 참가해 오케스트라 악장을 맡았으며, 이후 Chamber Music Society of Lincoln Center 소속 연주자들과 함께 실내악 무대에 오르기도 했다.',
@@ -96,7 +96,7 @@ const profilesBySession: Record<string, Profile[]> = {
       photo: 'images/yang-hyekyung.jpg',
       photoPosition: 'center center',
       intro:
-        '한예종 영재 졸업 및 주요 콩쿠르에서 다수 입상으로 연주력을 인정받은 비올리스트. 섬세한 음악적 감각으로 국내외 무대를 누비는 연주자.',
+        '한예종 영재 졸업 및 주요 콩쿠르에서 다수 입상으로 연주력을 인정받은 비올리스트.\n섬세한 음악적 감각으로 국내외 무대를 누비는 연주자.',
       bio: [
         '비올리스트 양혜경은 예원학교를 졸업하고 서울예술고등학교에 입학한 뒤, 한국예술종합학교를 영재 졸업하며 일찍이 음악적 재능과 가능성을 인정받았다. 세계일보콩쿠르와 해외파견콩쿠르에서 1위를 차지했으며, 음연콩쿠르 1위, 음악춘추콩쿠르 2위, 음악저널콩쿠르 3위, 오사카 국제 음악 콩쿠르 3위 등 국내외 유수의 콩쿠르에서 꾸준히 입상하며 탄탄한 연주 실력을 입증했다. 특히 Fanny Mendelssohn International Competition 실내악 부문 1위를 수상하며 독주뿐 아니라 앙상블에서도 뛰어난 음악적 역량을 보여주었다.',
         '국내외 다양한 음악 축제와 오케스트라에서 활발한 연주 활동을 이어온 그는 대관령국제음악제, 미국 Atlantic Music Festival, Lindenbaum Festival Orchestra 등에 참여하며 폭넓은 무대 경험을 쌓았다. 또한 프랑스와 이탈리아, 미국, 일본 등 세계 각지에서 연주하며 음악적 영역을 넓혀왔으며, Joy of Strings와 함께 프랑스 및 이탈리아 페스티벌 무대에 참여하는 등 국제적인 활동도 이어왔다. Seoul Symphony Orchestra, 루마니아 Oradea State Philharmonic Orchestra 등과 협연하며 솔로이스트로서의 역량도 선보였다.',
@@ -111,7 +111,7 @@ const profilesBySession: Record<string, Profile[]> = {
       photo: 'images/lee-jeheon.jpg',
       photoPosition: 'center center',
       intro:
-        '연세대 졸업 및 독일 드레스덴 음대, 베를린 한스아이슬러 음대 석사 졸업. 국제 실내악 콩쿠르 2년 연속 1위, 깊이 있는 음악적 해석을 지닌 첼리스트.',
+        '연세대 졸업 및 독일 드레스덴 음대, 베를린 한스아이슬러 음대 석사 졸업.\n국제 실내악 콩쿠르 2년 연속 1위, 깊이 있는 음악적 해석을 지닌 첼리스트.',
       bio: [
         '첼리스트 이제헌은 15세에 첼로를 처음 시작하여 선화예술고등학교와 연세대학교 관현악과를 졸업하였다. 그 후 도독하여 드레스덴 국립음대에서 석사과정을 졸업하였고 베를린 한스아이슬러 음악대학에서 실내악 석사과정을 수학하며 전문 연주자로서의 기반을 마련하였다.',
         '양성원, 주연선, 신지숙, 박혜준, 김태우, Emil Rovner를 사사한 그는 독일 외 여러국가에서 故 Lynn Harrell, 故 Antonio Meneses, David Geringas, Miklós Perényi, Ivan Monighetti, Clive Greensmith, Enrico Dindo, Jan Vogler 등 세계적인 연주자들에게 마스터클래스를 수료했으며 Dresden Musikfestspiele에서 세계적인 대가인 David Geringas를 사사하며 장학금을 받았다.',
@@ -127,7 +127,7 @@ const profilesBySession: Record<string, Profile[]> = {
       photo: 'images/hwang-geonyoung.jpg',
       photoPosition: 'center center',
       intro:
-        '독일 한스 아이슬러 학사 및 쾰른 국립음대 석사 최고점 졸업. 리히터 국제 피아노 콩쿠르 1위 수상 피아니스트.',
+        '독일 한스 아이슬러 학사 및 쾰른 국립음대 석사 최고점 졸업.\n리히터 국제 피아노 콩쿠르 1위 수상 피아니스트.',
       bio: [
         '솔로와 실내악, 협연을 넘나들며 깊이 있는 음악으로 청중과 교감해 온 피아니스트 황건영은 연주와 기획, 교육을 아우르며 활동의 폭을 넓혀 가고 있다.',
         '예원학교를 졸업하고 서울예술고등학교와 한국예술종합학교 예비학교에 재학하던 중 베를린 한스 아이슬러 국립음악대학에 조기 입학했다. 야마하 유럽 재단의 후원으로 독일 국가장학금(Deutschlandstipendium)을 받았고, 학사 과정을 우등으로 졸업했다. 쾰른 국립음악대학에서는 피아노 석사 과정을 최고 점수로, 최고연주자과정(Konzertexamen)을 심사위원 최고 점수로 마치고 같은 시기 미국 콜번 스쿨에서 아티스트 디플로마 과정을 전액 장학생으로 졸업했다.',
@@ -146,7 +146,7 @@ const profilesBySession: Record<string, Profile[]> = {
       name: '백향민',
       photo: 'images/baek-hyangmin.jpg',
       photoPosition: 'center center',
-      intro: '한국예술종합학교·숙명여대 겸임교수.\n과천시립교향악단 수석으로 활동하는 트럼페터.',
+      intro: '한예종·숙명여대 겸임교수.\n과천시립교향악단 수석으로 활동하는 트럼페터.',
       bio: [
         '따뜻하고 깊이 있는 음색으로 무대를 채우는 트럼페터 백향민은 18세에 처음 트럼펫을 접한 뒤 그 매력에 이끌려 음악가의 길에 들어섰다. 늦게 시작한 만큼 남다른 열정과 꾸준한 노력으로 자신만의 음악 세계를 구축해 왔으며, 독주와 오케스트라, 실내악을 넘나들며 폭넓은 연주 활동을 이어가고 있다.',
         '한국예술종합학교에서 트럼펫 전공 최초로 학사과정을 1년 조기 졸업하고 동 대학원 석사과정을 마쳤다. 이후 오스트리아 잘츠부르크 모차르테움 국립음대 최고연주자과정에 만점으로 수석 입학 및 졸업했으며, 독일 만하임 국립음대 최고연주자과정도 이수 중이다.',
@@ -163,7 +163,7 @@ const profilesBySession: Record<string, Profile[]> = {
       name: '김상민',
       photo: 'images/kim-sangmin.jpg',
       photoPosition: 'center center',
-      intro: '한국예술종합학교, 독일 데트몰트 국립음대 졸업.\n국내외 주요 오케스트라 객원 수석을 역임한 연주자.',
+      intro: '한예종, 독일 데트몰트 국립음대 졸업.\n국내외 주요 오케스트라 객원 수석을 역임한 연주자.',
       bio: [
         '트럼페터 김상민은 서울예술고등학교와 한국예술종합학교에서 수학하며 음악적 기반을 다졌으며, 이후 독일 데트몰트 국립음대 오케스트라센터(Orchesterzentrum NRW)를 졸업했다. 국내외 다양한 오케스트라와 실내악 무대에서 활동하며 폭넓은 연주 경험을 쌓아왔다.',
         '제주국제관악콩쿠르 실내악 부문과 아트실비아 실내악 콩쿠르에서 우승하며 실내악 연주자로서의 역량을 인정받았다. 특히 앙상블 활동을 통해 트럼펫의 다채로운 음색과 표현력을 선보이며 동료 연주자들과 음악적 호흡을 이어가고 있다.',
@@ -177,7 +177,7 @@ const profilesBySession: Record<string, Profile[]> = {
       name: '선수경',
       photo: 'images/seon-sugyeong.jpg',
       photoPosition: 'center center',
-      intro: '한국예술종합학교 호른 전공.\n한국관악진흥원 관악 콩쿠르 금관 부문 전체 1위를 차지한 루키 호르니스트.',
+      intro: '한예종 호른 전공.\n한국관악진흥원 관악 콩쿠르 금관 부문 전체 1위를 차지한 루키 호르니스트.',
       bio: [
         '선수경은 초등학교 시절 금관앙상블 활동을 계기로 호른을 처음 접하며 음악의 길을 걷기 시작했다. 앙상블을 통해 여러 악기가 하나의 음악을 만들어가는 즐거움을 경험했고, 이후 호른을 전공하며 자신만의 음악적 색깔을 찾아가고 있다. 현재 한국예술종합학교에서 호른을 전공하며 연주자로서의 역량을 쌓아가고 있다.',
         '2023년 제42회 한국음악협회 해외파견콩쿠르 호른 부문 2위에 입상했으며, 같은 해 제1회 한국관악진흥원 관악 콩쿠르에서 금관 부문 전체 1위(고등부)를 수상하며 연주자로서의 가능성을 인정받았다. 2024년에는 금호영체임버에 선발되어 목관 5중주팀 뷰자데 퀸텟(Vu Jade Woodwind Quintet)의 호른 주자로 금호아트홀 연세 무대에 올랐다. 2025년에는 KBS교향악단 인턴십에 선발되어 오케스트라 연주자로서의 경험을 넓혔다.',
@@ -191,7 +191,7 @@ const profilesBySession: Record<string, Profile[]> = {
       name: '이종원',
       photo: 'images/lee-jongwon.jpg',
       photoPosition: 'center center',
-      intro: '한양대학교 학사 및 한국예술종합학교 석사 졸업.\n대전시립교향악단의 트롬보니스트.',
+      intro: '한양대학교 학사 및 한예종 석사 졸업.\n대전시립교향악단의 트롬보니스트.',
       bio: [
         '트롬보니스트 이종원은 한양대학교 음악대학에서 트롬본을 전공하고 전액장학생으로 졸업한 뒤, 한국예술종합학교 대학원에서 석사과정을 마쳤다. 학창 시절부터 국내 주요 콩쿠르에서 두각을 나타내며 연주자로서의 기반을 다져왔다.',
         '2009년 서울대학교 콩쿠르 트롬본 부문 1위를 시작으로 2015년 부산음악콩쿠르 3위, 2016년 동아음악콩쿠르 3위, 2017년 해외파견콩쿠르 앙상블 부문 3위에 입상했다. 이후 2023년 제주국제관악콩쿠르 앙상블 부문 1위를 차지했으며, TNB 국제콩쿠르 앙상블 부문 2위, 국제트롬본협회(I.T.A.) 콩쿠르 4중주 및 12중주 부문 2위 등 실내악 분야에서도 꾸준히 성과를 거두었다. 금호문화재단 영체임버에 선정되어 연주회를 개최하기도 했다.',
@@ -205,7 +205,7 @@ const profilesBySession: Record<string, Profile[]> = {
       name: '서영찬',
       photo: 'images/seo-youngchan.jpg',
       photoPosition: 'center center',
-      intro: '한국예술종합학교 학사·석사 졸업 및 독주자과정 수료.\n악동뮤지션 4집 앨범 레코딩 참여 등 다채로운 음악적 행보를 이어가는 연주자.',
+      intro: '한예종 학사·석사 졸업 및 독주자과정 수료.\n악동뮤지션 4집 앨범 레코딩 참여 등 다채로운 음악적 행보를 이어가는 연주자.',
       bio: [
         '튜비스트 서영찬은 튜바의 묵직한 저음이 만들어내는 안정감과 그 안에 담긴 다채로운 표현 가능성에 매료되어 연주자의 길을 걸어왔다. 클래식부터 재즈, 실내악과 오케스트라에 이르기까지 다양한 음악적 경험을 바탕으로 장르와 형식에 얽매이지 않는 연주 활동을 펼치고 있다.',
         '한국예술종합학교에서 튜바를 전공하며 학사와 석사과정을 졸업하고, 이후 동 대학 독주자과정을 수료했다. 재학 중 실기 금관 부문 전체 우수자로 선정되어 경륜경정 장학금을 수여받았으며, 2011년 부산음악협회콩쿠르 1위, 2014년 해외파견음악콩쿠르·음악교육신문사콩쿠르·서울음악콩쿠르 1위 등 다수의 콩쿠르에서 입상하며 연주자로서의 역량을 인정받았다.',

@@ -40,7 +40,7 @@ export default function Profiles({ sessionId }: { sessionId: string }) {
                 {profile.instrument}
               </span>
               <h3 className="text-xl font-semibold text-bravi-ink mb-2">{profile.name}</h3>
-              <p className="text-sm text-bravi-ink/70 leading-relaxed flex-1 whitespace-pre-line">{profile.intro}</p>
+              <p className="text-sm text-bravi-ink/70 leading-relaxed flex-1 whitespace-pre-line break-keep">{profile.intro}</p>
               <button
                 type="button"
                 onClick={() => setSelected(profile)}
